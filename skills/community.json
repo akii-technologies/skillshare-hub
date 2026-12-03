@@ -618,6 +618,16 @@
     ]
   },
   {
+    "name": "optimize-page",
+    "description": "Audit one web page for search visibility and suggest improvements to titles, links, and direct answers.",
+    "source": "akii-technologies-ltd/akii-seo-ai-search-optimizer/skills/optimize-page",
+    "tags": [
+      "seo",
+      "marketing",
+      "frontend"
+    ]
+  },
+  {
     "name": "orca-cli",
     "description": "Orca Cli skill for AI agent workflows",
     "source": "stablyai/orca/orca-cli",
